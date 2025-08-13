@@ -1,0 +1,649 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Shared\\_Layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Shared\\_Layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Shared\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Shared\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\_ViewImports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\_ViewImports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\UILayout\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\UILayout\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\SocialMedia\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\SocialMedia\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\SocialMedia\\CreateSocialMedia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\SocialMedia\\CreateSocialMedia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Menu\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Menu\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Mail\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Mail\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Login\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Login\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Home\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Home\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Discount\\UpdateDiscount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Discount\\UpdateDiscount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Discount\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Discount\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Discount\\CreateDiscount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Discount\\CreateDiscount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Default\\SendMessage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Default\\SendMessage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Default\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Default\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Contact\\UpdateContact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Contact\\UpdateContact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Contact\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Contact\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Contact\\CreateContact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Contact\\CreateContact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Category\\UpdateCategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Category\\UpdateCategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Category\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Category\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Category\\CreateCategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Category\\CreateCategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Booking\\UpdateBooking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Booking\\UpdateBooking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Booking\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Booking\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Booking\\CreateBooking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Booking\\CreateBooking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\BookATable\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\BookATable\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Basket\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Basket\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\AdminLayout\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\AdminLayout\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\About\\UpdateAbout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\About\\UpdateAbout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\About\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\About\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\About\\CreateAbout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\About\\CreateAbout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\SignalRDefault\\Index2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\SignalRDefault\\Index2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Statistic\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Statistic\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\SocialMedia\\UpdateSocialMedia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\SocialMedia\\UpdateSocialMedia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Register\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Register\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Setting\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealTimeRestaurant.WebUI\\Views\\Setting\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-13T11:22:05.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:22:01.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:21:53.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:21:48.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\UILayout\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\UILayout\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\UILayout\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\UILayout\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:21:43.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Menu\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Menu\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Menu\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Menu\\Index.cshtml",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAwwJYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:21:00.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Mail\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Mail\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Mail\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Mail\\Index.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:20:49.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwCgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:20:37.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:20:02.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:19:46.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdateDiscount.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Discount\\UpdateDiscount.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Discount\\UpdateDiscount.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Discount\\UpdateDiscount.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Discount\\UpdateDiscount.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:19:34.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateSocialMedia.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\SocialMedia\\CreateSocialMedia.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\SocialMedia\\CreateSocialMedia.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\SocialMedia\\CreateSocialMedia.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\SocialMedia\\CreateSocialMedia.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:12:40.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\SocialMedia\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\SocialMedia\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\SocialMedia\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\SocialMedia\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:12:52.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Discount\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Discount\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Discount\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Discount\\Index.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:19:23.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateDiscount.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Discount\\CreateDiscount.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Discount\\CreateDiscount.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Discount\\CreateDiscount.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Discount\\CreateDiscount.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:19:12.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SendMessage.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Default\\SendMessage.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Default\\SendMessage.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Default\\SendMessage.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Default\\SendMessage.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwCsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:19:02.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Default\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Default\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Default\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Default\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:18:56.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateContact.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Contact\\UpdateContact.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Contact\\UpdateContact.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Contact\\UpdateContact.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Contact\\UpdateContact.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwEoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:18:44.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Contact\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Contact\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Contact\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Contact\\Index.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwDMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:18:32.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateContact.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Contact\\CreateContact.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Contact\\CreateContact.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Contact\\CreateContact.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Contact\\CreateContact.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAwwEkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:18:23.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\BookATable\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\BookATable\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\BookATable\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\BookATable\\Index.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAwwFUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:10:47.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateBooking.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Booking\\CreateBooking.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Booking\\CreateBooking.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Booking\\CreateBooking.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Booking\\CreateBooking.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:10:59.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Booking\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Booking\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Booking\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Booking\\Index.cshtml",
+              "ViewState": "AgIAADsAAAAAAAAAAAAwwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:11:08.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UpdateBooking.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Booking\\UpdateBooking.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Booking\\UpdateBooking.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Booking\\UpdateBooking.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Booking\\UpdateBooking.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:11:18.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Category\\CreateCategory.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Category\\CreateCategory.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Category\\CreateCategory.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Category\\CreateCategory.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:11:29.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:11:40.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UpdateCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Category\\UpdateCategory.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Category\\UpdateCategory.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Category\\UpdateCategory.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Category\\UpdateCategory.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:11:47.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Basket\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Basket\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Basket\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Basket\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:10:35.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\AdminLayout\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\AdminLayout\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\AdminLayout\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\AdminLayout\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:10:31.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateAbout.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\About\\UpdateAbout.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\About\\UpdateAbout.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\About\\UpdateAbout.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\About\\UpdateAbout.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:10:22.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\About\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\About\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\About\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\About\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:09:55.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CreateAbout.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\About\\CreateAbout.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\About\\CreateAbout.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\About\\CreateAbout.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\About\\CreateAbout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:10:12.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index2.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\SignalRDefault\\Index2.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\SignalRDefault\\Index2.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\SignalRDefault\\Index2.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\SignalRDefault\\Index2.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:13:42.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Statistic\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Statistic\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Statistic\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Statistic\\Index.cshtml",
+              "ViewState": "AgIAAHoBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:13:11.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UpdateSocialMedia.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\SocialMedia\\UpdateSocialMedia.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\SocialMedia\\UpdateSocialMedia.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\SocialMedia\\UpdateSocialMedia.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\SocialMedia\\UpdateSocialMedia.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:13:05.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Register\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Register\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Register\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Register\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:12:10.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Setting\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealTimeRestaurant.WebUI\\Views\\Setting\\Index.cshtml",
+              "ToolTip": "C:\\Users\\khanu\\Desktop\\Murat y\u00FCcedag\\RealTimeRestaurantProject-master\\Restorant_projesi\\RealTimeRestaurant.WebUI\\Views\\Setting\\Index.cshtml",
+              "RelativeToolTip": "RealTimeRestaurant.WebUI\\Views\\Setting\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T11:12:19.566Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
